@@ -6,8 +6,8 @@
 	//Siteroot
 	define ('siteroot','http://127.0.0.1/');
 	//Database settings
-	define('servername', '127.0.0.1:3307');
-	define('username', 'root');
+    define('servername', 'db');
+    define('username', 'root');
 	define('password', 'root');
 	define('dbname', 'devopsterminal');
 	// Create connection
